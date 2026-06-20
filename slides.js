@@ -109,7 +109,7 @@ s('认识 Anime.js', el => {
   <span class="kw">if</span> (!start) start = ts;
   <span class="kw">const</span> progress = (ts - start) / <span class="num">1000</span>;
   el.style.transform =
-    <span class="str">`translateX(${progress * 200}px)`</span>;
+    <span class="str">'translateX(' + (progress * 200) + 'px)'</span>;
   <span class="kw">if</span> (progress &lt; <span class="num">1</span>)
     requestAnimationFrame(step);
 }
